@@ -3,7 +3,14 @@ import Section from "../components/case-study/Section";
 import SectionNav from "../components/case-study/SectionNav";
 import FigurePlaceholder from "../components/case-study/FigurePlaceholder";
 import QuestionList from "../components/case-study/QuestionList";
+import SlideViewer from "../components/case-study/SlideViewer";
 import { slugify } from "../lib/slugify";
+
+const slides = Array.from(
+  { length: 19 },
+  (_, i) =>
+    `/docs/identites-et-annuaires/slide-${String(i + 1).padStart(2, "0")}.jpg`,
+);
 
 const sections = [
   "Le besoin",
@@ -97,17 +104,8 @@ export default function ProjectControleAcces() {
               J'ai aussi présenté à l'oral le fonctionnement des annuaires et
               les attaques qui les visent.
             </p>
-            <p>
-              Le diaporama de ma présentation :{" "}
-              <a
-                href="/docs/identites-et-annuaires.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="text-blue underline underline-offset-2 hover:text-blue-deep"
-              >
-                Identités et annuaires (PDF)
-              </a>
-            </p>
+            <p>Le diaporama de ma présentation :</p>
+            <SlideViewer title="Identités et annuaires" slides={slides} />
           </Section>
 
           <Section title="Ce que je recommande">
