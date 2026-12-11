@@ -63,10 +63,11 @@ export default function HowIWork() {
 
         <Section title="L'audit, en parallèle">
           <p>
-            Depuis septembre 2025, je participe comme élève ingénieur aux
-            audits de formations menés par la Commission des titres
-            d'ingénieur. J'y analyse des écarts entre une situation réelle
-            et un référentiel, puis je rédige des recommandations. J'essaie
+            Depuis septembre 2025, je suis Expert Élève Ingénieur à la
+            Commission des titres d'ingénieur. J'y ai été formé aux méthodes
+            d'audit des formations d'ingénieurs : analyser des documents,
+            repérer les écarts avec un référentiel et formuler des
+            recommandations. J'essaie
             d'appliquer cette même lecture à mes propres projets, d'où les
             sections « limites connues » de ces pages.
           </p>

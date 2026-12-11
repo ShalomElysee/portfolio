@@ -8,13 +8,15 @@ export default function FigurePlaceholder({ captions }) {
         <ImageOff size={14} strokeWidth={2} />
         Captures à ajouter
       </p>
-      <ul className="mt-3 space-y-1.5">
-        {captions.map((caption) => (
-          <li key={caption} className="text-sm text-ink-soft">
-            {caption}
-          </li>
-        ))}
-      </ul>
+      {captions?.length > 0 && (
+        <ul className="mt-3 space-y-1.5">
+          {captions.map((caption) => (
+            <li key={caption} className="text-sm text-ink-soft">
+              {caption}
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }

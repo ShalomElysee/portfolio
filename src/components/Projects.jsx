@@ -11,7 +11,7 @@ export default function Projects() {
           Projets
         </p>
         <h2 className="mt-3 max-w-xl font-display text-3xl font-semibold text-ink md:text-4xl">
-          Des applications réelles, pour de vraies personnes.
+          Des applications réelles, pour un usage réel.
         </h2>
       </Reveal>
 
@@ -25,6 +25,11 @@ export default function Projects() {
               } border-b border-line`}
             >
               <div className="max-w-xl">
+                {project.label && (
+                  <p className="mb-2 font-mono text-xs uppercase tracking-widest text-blue">
+                    {project.label}
+                  </p>
+                )}
                 <h3 className="font-display text-xl font-semibold text-ink transition-colors group-hover:text-blue">
                   {project.name}
                 </h3>

@@ -20,18 +20,20 @@ export default function CaseStudyHero({ eyebrow, title, url, urlLabel, demo }) {
         {title}
       </h1>
 
-      <a
-        href={url}
-        target="_blank"
-        rel="noreferrer"
-        className="group mt-7 inline-flex items-center gap-2 rounded-full bg-yellow px-6 py-3 font-sans text-base font-medium text-blue-deep transition-colors hover:bg-yellow-strong"
-      >
-        {urlLabel}
-        <ExternalLink
-          size={16}
-          className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-        />
-      </a>
+      {url && (
+        <a
+          href={url}
+          target="_blank"
+          rel="noreferrer"
+          className="group mt-7 inline-flex items-center gap-2 rounded-full bg-yellow px-6 py-3 font-sans text-base font-medium text-blue-deep transition-colors hover:bg-yellow-strong"
+        >
+          {urlLabel}
+          <ExternalLink
+            size={16}
+            className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+          />
+        </a>
+      )}
 
       {demo && (
         <p className="mt-4 font-mono text-xs text-blue">

@@ -1,6 +1,20 @@
 // Résumé affiché sur l'accueil. Le détail de chaque projet vit dans sa propre page.
 export const projects = [
   {
+    slug: "talenthub",
+    name: "TalentHub",
+    label: "Projet de cours · Analyse de risques",
+    tagline:
+      "Sécurisation d'un site RH fictif : analyse du risque, passage en HTTPS et vérification avec Wireshark.",
+  },
+  {
+    slug: "controle-acces-reseau",
+    name: "Contrôle d'accès au réseau",
+    label: "Projet de groupe M1 · En cours",
+    tagline:
+      "Vérifier qui se connecte au réseau d'une entreprise. Ma partie : l'annuaire des comptes.",
+  },
+  {
     slug: "sweethome",
     name: "SweetHome",
     tagline:
