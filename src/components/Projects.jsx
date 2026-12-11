@@ -11,7 +11,7 @@ export default function Projects() {
           Projets
         </p>
         <h2 className="mt-3 max-w-xl font-display text-3xl font-semibold text-ink md:text-4xl">
-          Des applications réelles, pour un usage réel.
+          Des projets concrets, de l'analyse de risques à la mise en ligne.
         </h2>
       </Reveal>
 
